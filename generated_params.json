@@ -1,0 +1,15 @@
+{
+  "presetName": "SandmanTone",
+  "amp1": {
+    "modelIndex": 100,
+    "inputDrive": 8.5,
+    "bass": 7.5,
+    "mid": 3,
+    "treble": 7,
+    "presence": 6.5,
+    "masterVolume": 7
+  },
+  "cab1": {
+    "cabIndex": 412
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "106": {
+    "name": "Amp 1",
+    "parameters": {
+      "0": "Amp Type / Model",
+      "1": "Input Drive",
+      "2": "Bass",
+      "3": "Mid",
+      "4": "Treble",
+      "5": "Presence",
+      "6": "Master Volume",
+      "7": "Depth"
+    }
+  },
+  "107": {
+    "name": "Amp 2",
+    "parameters": {
+      "0": "Amp Type / Model",
+      "1": "Input Drive",
+      "2": "Bass",
+      "3": "Mid",
+      "4": "Treble",
+      "5": "Presence",
+      "6": "Master Volume",
+      "7": "Depth"
+    }
+  },
+  "108": {
+    "name": "Cab 1",
+    "parameters": {
+      "0": "Cab Type / Model",
+      "1": "Mic Type",
+      "2": "Low Cut",
+      "3": "High Cut"
+    }
+  },
+  "116": {
+    "name": "Reverb 1",
+    "parameters": {
+      "0": "Reverb Type",
+      "1": "Time",
+      "2": "Size",
+      "3": "Mix",
+      "4": "Level"
+    }
+  },
+  "100": {
+    "name": "Compressor 1",
+    "parameters": {
+      "0": "Comp Type",
+      "1": "Threshold",
+      "2": "Ratio",
+      "3": "Attack",
+      "4": "Release",
+      "5": "Level"
+    }
+  },
+  "10": {
+    "name": "Wah 1",
+    "parameters": {
+      "0": "Wah Type",
+      "1": "Control",
+      "2": "Min Freq",
+      "3": "Max Freq",
+      "4": "Mix"
+    }
+  }
+}
